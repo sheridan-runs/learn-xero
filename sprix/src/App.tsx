@@ -48,7 +48,7 @@ function App() {
 
         <div className="flex items-center justify-center gap-2 text-xs text-slate-500 font-medium">
           <Lock className="w-3 h-3" /> 
-          <span>Privacy First: No login required. Data stays on your device.</span>
+          <span>No login needed. Your answers stay on your device.</span>
         </div>
       </header>
 
@@ -96,7 +96,7 @@ function App() {
           <div className="mt-12 p-6 bg-slate-900/30 rounded-2xl border border-slate-800/50 text-center text-sm text-slate-500">
             <p>
               <strong>Why take this audit?</strong> <br/>
-              Most businesses use less than 50% of Xero's power. This tool was built by 
+              Plenty of businesses only use part of what Xero can do. This tool was built by 
               <a href="https://nurture.kiwi" target="_blank" className="text-pink-500 hover:underline ml-1">Nurture</a> to help NZ owners stop doing manual data entry.
             </p>
           </div>

@@ -116,7 +116,7 @@ export const calculateHealthScore = (answers: Record<number, number>) => {
 
   if (percentage < 40) {
     title = "The Manual Operator";
-    description = "You are likely spending 4-6 hours a month on tasks that could be automated. You are working for Xero; it's not working for you.";
+    description = "You are likely spending 4-6 hours a month on tasks that could be automated. Right now you're working for Xero instead of Xero working for you.";
     action = "Stop typing bills manually. Set up 'Auto-forwarding' today.";
     
     // Low Score: Empathy First
@@ -127,14 +127,14 @@ export const calculateHealthScore = (answers: Record<number, number>) => {
     
   } else if (percentage < 80) {
     title = "The Spreadsheet Survivor";
-    description = "You're safe, but slow. You're doing the basics right, but missing out on the 'magic' features (Bank Rules, Bulk Coding) that save hours.";
+    description = "You're safe, but slow. You're doing the basics right, but missing the features that save hours, like Bank Rules and Bulk Coding.";
     action = "Turn on 'Invoice Reminders' and set up 3 Bank Rules this week.";
     
     // Mid Score: Value First
-    ctaContext = "Hi, I'm Sheridan 👋. You have a solid foundation, but you're working harder than you need to. I can help you unlock the automation features you're already paying for.";
+    ctaContext = "Hi, I'm Sheridan. You've got a solid foundation but you're working harder than you need to. I can help you use the automation you're already paying for.";
     ctaText = "Get a Xero Tune-Up";
     ctaUrl = "https://nurture.kiwi/virtual-cfo/";
-    ctaSubtext = "Small tweaks. Massive time savings."; // <--- Benefit Driven
+    ctaSubtext = "A few small changes can save you hours."; // <--- Benefit Driven
     
   } else {
     title = "The Cloud Native";
