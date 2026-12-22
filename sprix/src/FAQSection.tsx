@@ -12,11 +12,11 @@ const faqs = [
   },
   {
     question: "How do I avoid typing bills manually?",
-    answer: "Every Xero organization has a unique email address. You can auto-forward your supplier invoices (PDFs) to this address, and Xero will create a draft bill for you automatically."
+    answer: "Every Xero organisation has a unique email address. You can auto-forward your supplier invoices (PDFs) to this address, and Xero will create a draft bill for you automatically."
   },
   {
     question: "What is a good Xero Health Score?",
-    answer: "We aim for a score of 80% or higher. This indicates you are using automation features effectively. A score below 40% suggests you are spending too much time on manual data entry."
+    answer: "Aim for a score of 80% or higher. That means you're using the automation features well. A score below 40% suggests you are spending too much time on manual data entry."
   }
 ];
 
